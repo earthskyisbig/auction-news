@@ -9,3 +9,6 @@ __pycache__/
 *.pyc
 data/*.db.*
 !data/news.db.gz
+
+scripts/telegram_bot.log
+scripts/*.bak
